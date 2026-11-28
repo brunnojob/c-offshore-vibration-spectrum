@@ -1,4 +1,4 @@
 date=2026-11-28
-seq=267
-ts=1795873526
-scope=adc-dma
+seq=268
+ts=1795873531
+scope=fft-window
