@@ -1,4 +1,4 @@
 date=2026-11-30
-seq=704
-ts=1796015245
-scope=bearing-fault
+seq=705
+ts=1796015246
+scope=fft-window
