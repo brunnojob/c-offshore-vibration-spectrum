@@ -1,4 +1,4 @@
 date=2026-12-02
-seq=210
-ts=1796181655
-scope=adc-dma
+seq=211
+ts=1796181656
+scope=bearing-fault
