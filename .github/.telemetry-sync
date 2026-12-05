@@ -1,4 +1,4 @@
 date=2026-12-05
-seq=279
-ts=1796440203
-scope=filter
+seq=280
+ts=1796440209
+scope=adc-dma
