@@ -1,4 +1,4 @@
 date=2026-12-05
-seq=1040
-ts=1796441607
-scope=filter
+seq=1041
+ts=1796441609
+scope=fft-window
