@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Extract vibration RMS, crest factor, peak frequency and amplitude from offshore rotating equipment captures with a portable C17 CLI.">
+  <meta name="theme-color" content="#0a111d">
+  <title>Vibration Spectrum | Offshore rotating equipment diagnostics</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body style="--accent:#83ddfa">
+  <nav aria-label="Project">
+    <span>Vibration Spectrum</span>
+    <a href="https://github.com/brunnojob/c-offshore-vibration-spectrum">View on GitHub</a>
+  </nav>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <div>
+        <p class="language">C · Terminal application</p>
+        <h1 id="headline">Offshore rotating equipment diagnostics</h1>
+        <p>Extract vibration RMS, crest factor, peak frequency and amplitude from offshore rotating equipment captures with a portable C17 CLI.</p>
+        <div class="command" aria-labelledby="start">
+          <h2 id="start">Run in one command</h2>
+          <div class="command-inner">
+            <div class="platforms">
+              <div role="group" aria-label="Operating system">
+                <button type="button" aria-pressed="true" data-command="curl -fsSL https://raw.githubusercontent.com/brunnojob/c-offshore-vibration-spectrum/main/run.sh | sh">Linux / macOS</button>
+                <button type="button" aria-pressed="false" data-command="irm https://raw.githubusercontent.com/brunnojob/c-offshore-vibration-spectrum/main/run.ps1 | iex">Windows</button>
+              </div>
+              <button class="copy" type="button">Copy</button>
+            </div>
+            <pre><code>curl -fsSL https://raw.githubusercontent.com/brunnojob/c-offshore-vibration-spectrum/main/run.sh | sh</code></pre>
+          </div>
+          <p class="feedback" role="status"></p>
+        </div>
+      </div>
+      <figure class="terminal">
+        <img src="assets/demo.gif" width="1100" height="510" alt="Seven simulated bearing captures show a 30 Hz shaft frequency while a seawater lift pump crosses the demonstration RMS alert band.">
+        <figcaption>Terminal recording · Simulated offshore data</figcaption>
+      </figure>
+    </section>
+    <section class="details" aria-label="Quick documentation">
+      <article><h2>Where it fits</h2><ul><li>Triage pump and motor vibration captures during condition monitoring.</li><li>Compare rising vibration severity and check dominant frequencies against shaft speed.</li></ul></article>
+      <article><h2>CLI options</h2>
+        <p><code>--demo</code> starts the replay. Add <code>--fast</code> to skip delays. Use <code>--help</code> for usage.</p>
+        <p>Run the binary with no flags to read headerless time,acceleration CSV from stdin. Use timestamps in seconds and consistent acceleration units. The parser accepts 8–4,096 samples.</p>
+      </article>
+      <article><h2>How it works</h2><p>A C17 CSV parser validates finite input and uniform sampling. The spectrum kernel removes DC, applies a Hann window and evaluates the one-sided discrete Fourier transform. RMS and crest factor use the centered time-domain samples.</p></article>
+    </section>
+  </main>
+  <footer>
+    <a href="https://github.com/brunnojob/c-offshore-vibration-spectrum#cli-reference">Full CLI reference</a>
+    <a href="https://github.com/brunnojob/c-offshore-vibration-spectrum/releases/latest">Download releases</a>
+    <a href="https://github.com/brunnojob/c-offshore-vibration-spectrum/blob/main/LICENSE">License</a>
+  </footer>
+</body>
+</html>
